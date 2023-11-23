@@ -1,4 +1,3 @@
-# Jitterbit interpreter
 Unofficial knowledge base on Jitterbit script processing.
 
 ## Original implementation
