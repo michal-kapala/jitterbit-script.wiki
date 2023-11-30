@@ -1,4 +1,6 @@
-# Original sources
+# jitterbit-studio-core
+
+This library evaluates scripts, resolving dependencies on external data elements (e.g. sources, targets, transformations).
 
 ## ExpressionParser
 
