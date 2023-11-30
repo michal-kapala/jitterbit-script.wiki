@@ -1,5 +1,5 @@
 # Original sources
-Tokenizer classes decompiled from Jitterbit Studio's syntax highlighting (10.55).
+Tokenizer classes decompiled from Jitterbit Studio (10.55).
 
 
 ## Transform
