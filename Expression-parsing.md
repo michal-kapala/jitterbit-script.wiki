@@ -1,6 +1,8 @@
 # jitterbit-studio-core
 
-This library evaluates scripts, resolving dependencies on external data elements (e.g. sources, targets, transformations).
+This library parses script expressions, resolving dependencies on external data elements (e.g. sources, targets, transformations).
+
+See [`Transform.Token`](https://github.com/michal-kapala/jitterbit-interpreter/wiki/Tokenizers#transform) for tokenization details.
 
 ## ExpressionParser
 
