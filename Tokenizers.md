@@ -1,6 +1,7 @@
-# Original sources
-Tokenizer classes decompiled from Jitterbit Studio (10.55).
+Script content tokenizers decompiled from Jitterbit Studio (10.55).
 
+# jitterbit-studio-core
+This library performs static evaluation of Jitterbit and JS scripts, `Transform.Token` tokens are later parsed into expressions.
 
 ## Transform
 `jitterbit-studio-core-1.0.0-SNAPSHOT\org\jitterbit\integration\data\script\Transform.java`
@@ -2095,7 +2096,10 @@ public class Transform
 
 ```
 
-# Classes
+# jitterbit-utils
+
+This library is likely responsible for syntax highlighting.
+
 ## Tokens
 `jitterbit-studio-core-ui-1.0.0-SNAPSHOT\org\jitterbit\integration\client\ui\script\partition\Tokens.java`
 
